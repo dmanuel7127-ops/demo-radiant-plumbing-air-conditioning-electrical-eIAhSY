@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Radiant Plumbing, Air Conditioning, & Electrical | Austin, TX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/motion@latest/dist/motion.js"></script>
+<style>
+  :root {
+    --base: #0b0f14;
+    --layer: #151a21;
+    --gold: #c9a24b;
+    --off-white: #f2ede3;
+    --muted: #a39a8c;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background-color: var(--base);
+    color: var(--off-white);
+    font-family: 'Inter', sans-serif;
+  }
+  .font-serif-display { font-family: 'Fraunces', serif; }
+  .text-gold { color: var(--gold); }
+  .bg-gold { background-color: var(--gold); }
+  .border-gold { border-color: var(--gold); }
+  .bg-layer { background-color: var(--layer); }
+  .text-muted { color: var(--muted); }
+
+  .hairline {
+    height: 1px;
+    background: linear-gradient(to right, transparent, rgba(201,162,75,0.4), transparent);
+    border: none;
+  }
+
+  .btn-gold {
+    background-color: var(--gold);
+    color: #0b0f14;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    transition: box-shadow 0.2s ease;
+  }
+  .btn-gold:hover { box-shadow: 0 0 24px rgba(201,162,75,0.35); }
+
+  .nav-link {
+    color: var(--off-white);
+    opacity: 0.85;
+    letter-spacing: 0.08em;
+    transition: opacity 0.2s ease, color 0.2s ease;
+  }
+  .nav-link:hover { opacity: 1; color: var(--gold); }
+
+  .card-frame {
+    background-color: var(--layer);
+    border: 1px solid rgba(201,162,75,0.15);
+    transition: border-color 0.2s ease;
+  }
+  .card-frame:hover { border-color: rgba(201,162,75,0.5); }
+
+  .gallery-frame {
+    border: 2px solid transparent;
+    transition: border-color 0.25s ease, transform 0.25s ease;
+  }
+  .gallery-frame:hover {
+    border-color: var(--gold);
+  }
+
+  input, textarea {
+    background-color: #0e1218;
+    border: 1px solid rgba(163,154,140,0.3);
+    color: var(--off-white);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  input:focus, textarea:focus {
+    outline: none;
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(201,162,75,0.15);
+  }
+  input::placeholder, textarea::placeholder { color: var(--muted); }
+
+  .small-caps {
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-size: 0.75rem;
+    color: var(--gold);
+  }
+
+  @keyframes reveal-up { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+  .reveal { animation: reveal-up 0.7s ease-out both; }
+  .reveal-d1 { animation-delay: 0.08s; }
+  .reveal-d2 { animation-delay: 0.16s; }
+  .reveal-d3 { animation-delay: 0.24s; }
+  .reveal-d4 { animation-delay: 0.32s; }
+  @media (prefers-reduced-motion: reduce) { .reveal { animation: none; opacity: 1; transform: none; } }
+</style>
+</head>
+<body class="antialiased">
+
+<!-- Header -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-[#0b0f14]/90 backdrop-blur-md">
+  <div class="hairline"></div>
+  <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="#home" class="font-serif-display text-lg md:text-xl text-off-white tracking-wide" style="color: var(--off-white);">
+      Radiant <span class="text-gold">Plumbing</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-8 text-xs">
+      <a href="#services" class="nav-link">SERVICES</a>
+      <a href="#why" class="nav-link">WHY US</a>
+      <a href="#reviews" class="nav-link">REVIEWS</a>
+      <a href="#gallery" class="nav-link">GALLERY</a>
+      <a href="#contact" class="nav-link">CONTACT</a>
+    </nav>
+    <a href="tel:(512) 690-4935" class="btn-gold px-5 py-3 rounded-sm text-xs whitespace-nowrap">CALL NOW</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section id="home" class="relative min-h-[92vh] flex items-end pt-32">
+  <div class="absolute inset-0 -z-10">
+    <img src="https://images.pexels.com/photos/8486928/pexels-photo-8486928.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Professional plumber at work" class="w-full h-full object-cover">
+    <div class="absolute inset-0" style="background: linear-gradient(180deg, rgba(11,15,20,0.55) 0%, rgba(11,15,20,0.75) 45%, rgba(11,15,20,1) 100%);"></div>
+  </div>
+  <div class="max-w-6xl mx-auto px-6 pb-24 w-full">
+    <p class="small-caps reveal">Austin, Texas — Since Day One</p>
+    <h1 class="font-serif-display text-4xl md:text-6xl lg:text-7xl leading-tight mt-4 max-w-3xl reveal reveal-d1">
+      Plumbing, Air, & Electrical — <span class="text-gold italic">Handled with Precision.</span>
+    </h1>
+    <p class="text-muted text-base md:text-lg mt-6 max-w-xl reveal reveal-d2">
+      Trusted by Austin homeowners for dependable repairs, elegant installations, and honest service — day or night.
+    </p>
+    <div class="mt-10 flex flex-wrap gap-4 reveal reveal-d3">
+      <a href="tel:(512) 690-4935" class="btn-gold px-8 py-4 rounded-sm text-sm">Call (512) 690-4935</a>
+      <a href="#contact" class="px-8 py-4 rounded-sm text-sm border border-gold/40 text-off-white hover:border-gold transition-colors">Request Service</a>
+    </div>
+  </div>
+</section>
+
+<div class="max-w-6xl mx-auto px-6"><div class="hairline"></div></div>
+
+<!-- Services -->
+<section id="services" class="py-28 md:py-36">
+  <div class="max-w-6xl mx-auto px-6">
+    <p class="small-caps reveal">What We Do</p>
+    <h2 class="font-serif-display text-3xl md:text-5xl mt-4 max-w-2xl reveal reveal-d1">Comprehensive Home Services, Delivered with Craft</h2>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-16">
+      <div class="card-frame p-8 rounded-sm reveal reveal-d1">
+        <svg class="w-8 h-8 text-gold mb-6" fill="none" stroke="currentColor" stroke-width="1.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v4m0 0a4 4 0 100 8 4 4 0 000-8zm0 8v6m-6-2h12"/></svg>
+        <h3 class="font-serif-display text-xl">Leak Detection & Repair</h3>
+        <p class="text-muted text-sm mt-3 leading-relaxed">Precise, non-invasive detection technology to locate hidden leaks before they become costly damage.</p>
+      </div>
+      <div class="card-frame p-8 rounded-sm reveal reveal-d2">
+        <svg class="w-8 h-8 text-gold mb-6" fill="none" stroke="currentColor" stroke-width="1.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4h16v6H4zM4 14h16v6H4zM8 7h.01M8 17h.01"/></svg>
+        <h3 class="font-serif-display text-xl">Water Heater Installation</h3>
+        <p class="text-muted text-sm mt-3 leading-relaxed">Tank and tankless systems, professionally installed and matched to your household's needs.</p>
+      </div>
+      <div class="card-frame p-8 rounded-sm reveal reveal-d3">
+        <svg class="w-8 h-8 text-gold mb-6" fill="none" stroke="currentColor" stroke-width="1.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2v2m0 16v2M4.2 4.2l1.4 1.4m12.8 12.8l1.4 1.4M2 12h2m16 0h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4M12 8a4 4 0 100 8 4 4 0 000-8z"/></svg>
+        <h3 class="font-serif-display text-xl">AC Repair & Installation</h3>
+        <p class="text-muted text-sm mt-3 leading-relaxed">Keeping Austin cool through the heat with full-service HVAC diagnostics and system replacement.</p>
+      </div>
+      <div class="card-frame p-8 rounded-sm reveal reveal-d1">
+        <svg class="w-8 h-8 text-gold mb-6" fill="none" stroke="currentColor" stroke-width="1.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg>
+        <h3 class="font-serif-display text-xl">Electrical Services</h3>
+        <p class="text-muted text-sm mt-3 leading-relaxed">Panel upgrades, rewiring, and fixture installation completed to code, with safety as the priority.</p>
+      </div>
+      <div class="card-frame p-8 rounded-sm reveal reveal-d2">
+        <svg class="w-8 h-8 text-gold mb-6" fill="none" stroke="currentColor" stroke-width="1.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12a7 7 0 0114 0v5a2 2 0 01-2 2h-1v-7h3M5 12v7h1a2 2 0 002-2v-5H5z"/></svg>
+        <h3 class="font-serif-display text-xl">Drain Cleaning</h3>
+        <p class="text-muted text-sm mt-3 leading-relaxed">Hydro-jetting and mechanical clearing for stubborn clogs, restoring full flow throughout your home.</p>
+      </div>
+      <div class="card-frame p-8 rounded-sm reveal reveal-d3">
+        <svg class="w-8 h-8 text-gold mb-6" fill="none" stroke="currentColor" stroke-width="1.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4.5 8-11.5A8 8 0 0012 2a8 8 0 00-8 8.5C4 17.5 12 22 12 22z"/></svg>
+        <h3 class="font-serif-display text-xl">Emergency Plumbing</h3>
+        <p class="text-muted text-sm mt-3 leading-relaxed">Burst pipes and sudden failures don't wait for business hours — neither do we.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="max-w-6xl mx-auto px-6"><div class="hairline"></div></div>
+
+<!-- Why Choose Us -->
+<section id="why" class="py-28 md:py-36">
+  <div class="max-w-6xl mx-auto px-6">
+    <p class="small-caps reveal">Why Choose Us</p>
+    <h2 class="font-serif-display text-3xl md:text-5xl mt-4 max-w-2xl reveal reveal-d1">Service Built on Trust, Not Shortcuts</h2>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-16">
+      <div class="reveal reveal-d1">
+        <svg class="w-7 h-7 text-gold mb-4" fill="none" stroke="currentColor" stroke-width="1.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        <h3 class="font-serif-display text-lg">Licensed & Insured</h3>
+        <p class="text-muted text-sm mt-2 leading-relaxed">Fully licensed technicians backed by comprehensive insurance for your peace of mind.</p>
+      </div>
+      <div class="reveal reveal-d2">
+        <svg class="w-7 h-7 text-gold mb-4" fill="none" stroke="currentColor" stroke-width="1.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        <h3 class="font-serif-display text-lg">Fast Response Times</h3>
+        <p class="text-muted text-sm mt-2 leading-relaxed">Same-day appointments and rapid dispatch for urgent plumbing and electrical needs.</p>
+      </div>
+      <div class="reveal reveal-d3">
+        <svg class="w-7 h-7 text-gold mb-4" fill="none" stroke="currentColor" stroke-width="1.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m-6 4h6m-6 4h4M5 3h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2z"/></svg>
+        <h3 class="font-serif-display text-lg">Upfront, Transparent Pricing</h3>
+        <p class="text-muted text-sm mt-2 leading-relaxed">You'll know the cost before we start — no hidden fees, no surprises on the invoice.</p>
+      </div>
+      <div class="reveal reveal-d4">
+        <svg class="w-7 h-7 text-gold mb-4" fill="none" stroke="currentColor" stroke-width="1.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7m-14 0v8a2 2 0 002 2h3m5-10l2 2m-2-2v10a2 2 0 002-2h3"/></svg>
+        <h3 class="font-serif-display text-lg">Local & Family-Owned</h3>
+        <p class="text-muted text-sm mt-2 leading-relaxed">Proudly rooted in Austin, serving our neighbors with the care of a family business.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="max-w-6xl mx-auto px-6"><div class="hairline"></div></div>
+
+<!-- Reviews -->
+<section id="reviews" class="py-28 md:py-36">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <p class="small-caps reveal">Reputation</p>
+    <h2 class="font-serif-display text-3xl md:text-5xl mt-4 reveal reveal-d1">Trusted Across Austin</h2>
+    <div class="mt-12 inline-flex flex-col items-center card-frame px-12 py-10 rounded-sm reveal reveal-d2">
+      <div class="flex items-center gap-1 text-gold">
+        <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9L5.7 21l1.7-7L2 9.2l7.1-.6L12 2z"/></svg>
+        <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9L5.7 21l1.7-7L2 9.2l7.1-.6L12 2z"/></svg>
+        <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9L5.7 21l1.7-7L2 9.2l7.1-.6L12 2z"/></svg>
+        <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9L5.7 21l1.7-7L2 9.2l7.1-.6L12 2z"/></svg>
+        <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.9L5.7 21l1.7-7L2 9.2l7.1-.6L12 2z"/></svg>
+      </div>
+      <p class="font-serif-display text-4xl md:text-5xl mt-4">4.8<span class="text-muted text-2xl">/5</span></p>
+      <p class="text-muted text-sm mt-2 tracking-wide">Based on 17,285 Google Reviews</p>
+    </div>
+  </div>
+</section>
+
+<div class="max-w-6xl mx-auto px-6"><div class="hairline"></div></div>
+
+<!-- Gallery -->
+<section id="gallery" class="py-28 md:py-36">
+  <div class="max-w-6xl mx-auto px-6">
+    <p class="small-caps reveal">Our Work</p>
+    <h2 class="font-serif-display text-3xl md:text-5xl mt-4 max-w-2xl reveal reveal-d1">A Glimpse Into Every Job</h2>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-16">
+      <div class="gallery-frame rounded-sm overflow-hidden reveal reveal-d1">
+        <img src="https://images.pexels.com/photos/8486928/pexels-photo-8486928.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Plumber servicing a home" class="w-full h-64 object-cover">
+      </div>
+      <div class="gallery-frame rounded-sm overflow-hidden reveal reveal-d2">
+        <img src="https://images.pexels.com/photos/16552851/pexels-photo-16552851.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Plumbing tools and fixtures" class="w-full h-64 object-cover">
+      </div>
+      <div class="gallery-frame rounded-sm overflow-hidden reveal reveal-d3">
+        <img src="https://images.pexels.com/photos/8486927/pexels-photo-8486927.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Technician at work" class="w-full h-64 object-cover">
+      </div>
+      <div class="gallery-frame rounded-sm overflow-hidden reveal reveal-d4">
+        <img src="https://images.pexels.com/photos/8486972/pexels-photo-8486972.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Pipe installation detail" class="w-full h-64 object-cover">
+      </div>
+      <div class="gallery-frame rounded-sm overflow-hidden reveal reveal-d1">
+        <img src="https://images.pexels.com/photos/27354192/pexels-photo-27354192.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Home service visit" class="w-full h-64 object-cover">
+      </div>
+      <div class="gallery-frame rounded-sm overflow-hidden reveal reveal-d2 flex items-center justify-center bg-layer">
+        <div class="text-center p-8">
+          <p class="font-serif-display text-2xl text-gold">Radiant</p>
+          <p class="text-muted text-xs tracking-widest mt-2 uppercase">Austin, TX</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="max-w-6xl mx-auto px-6"><div class="hairline"></div></div>
+
+<!-- Contact -->
+<section id="contact" class="py-28 md:py-36">
+  <div class="max-w-6xl mx-auto px-6">
+    <p class="small-caps reveal">Get In Touch</p>
+    <h2 class="font-serif-display text-3xl md:text-5xl mt-4 max-w-2xl reveal reveal-d1">Let's Take Care of It</h2>
+    <p class="text-muted mt-4 max-w-lg reveal reveal-d2">Serving Austin, TX and the surrounding areas. Reach out directly or send a message below.</p>
+
+    <div class="grid lg:grid-cols-2 gap-12 mt-14">
+      <div class="reveal reveal-d2">
+        <div class="card-frame p-8 rounded-sm">
+          <div class="flex items-center gap-4 mb-6">
+            <svg class="w-6 h-6 text-gold" fill="none" stroke="currentColor" stroke-width="1.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h2.28a1 1 0 01.97.76l1.1 4.4a1 1 0 01-.29.95l-1.68 1.68a12 12 0 006.36 6.36l1.68-1.68a1 1 0 01.95-.29l4.4 1.1a1 1 0 01.76.97V19a2 2 0 01-2 2h-1C9.16 21 3 14.84 3 7V5z"/></svg>
+            <a href="tel:(512) 690-4935" class="text-lg">(512) 690-4935</a>
+          </div>
+          <div class="flex items-center gap-4">
+            <svg class="w-6 h-6 text-gold" fill="none" stroke="currentColor" stroke-width="1.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.66 17.66A8 8 0 016.34 6.34a8 8 0 0111.32 11.32zM12 12a3 3 0 100-6 3 3 0 000 6z"/></svg>
+            <p class="text-lg">Austin, Texas</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="reveal reveal-d3 space-y-4">
+        <div>
+          <label class="text-xs tracking-widest uppercase text-muted">Name</label>
+          <input type="text" placeholder="Your full name" class="w-full mt-2 px-4 py-3 rounded-sm text-sm">
+        </div>
+        <div>
+          <label class="text-xs tracking-widest uppercase text-muted">Email</label>
+          <input type="email" placeholder="you@example.com" class="w-full mt-2 px-4 py-3 rounded-sm text-sm">
+        </div>
+        <div>
+          <label class="text-xs tracking-widest uppercase text-muted">Message</label>
+          <textarea rows="4" placeholder="Tell us what you need..." class="w-full mt-2 px-4 py-3 rounded-sm text-sm"></textarea>
+        </div>
+        <button type="submit" class="btn-gold w-full py-4 rounded-sm text-sm mt-2">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<div class="max-w-6xl mx-auto px-6"><div class="hairline"></div></div>
+
+<!-- Map -->
+<section id="map" class="py-28 md:py-36">
+  <div class="max-w-6xl mx-auto px-6">
+    <p class="small-caps reveal">Find Us</p>
+    <h2 class="font-serif-display text-3xl md:text-5xl mt-4 reveal reveal-d1">Serving Greater Austin</h2>
+    <div class="card-frame border border-gold/25 p-4 md:p-6 rounded-sm mt-12 reveal reveal-d2">
+      <iframe
+        src="https://www.google.com/maps?q=Radiant+Plumbing,+Air+Conditioning,+&+Electrical,+Austin,+TX&output=embed"
+        width="100%" height="420" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade" class="rounded-sm">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-16">
+  <div class="hairline max-w-6xl mx-auto mb-12"></div>
+  <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+    <div>
+      <p class="font-serif-display text-xl">Radiant <span class="text-gold">Plumbing</span></p>
+      <p class="text-muted text-sm mt-1">Austin, TX</p>
+    </div>
+    <div class="text-muted text-xs">
+      &copy; 2026 Radiant Plumbing, Air Conditioning, & Electrical. All rights reserved.
+    </div>
+    <div class="text-xs">
+      <a href="https://www.pexels.com/@kindelmedia" class="text-muted hover:text-gold transition-colors">Photos via Pexels</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  try {
+    document.querySelectorAll('.btn-gold, .card-frame, .gallery-frame').forEach(el => {
+      el.addEventListener('mouseenter', () => {
+        try { Motion.animate(el, { transform: ['scale(1)', 'scale(1.02)'] }, { duration: 0.2 }); } catch(e) {}
+      });
+      el.addEventListener('mouseleave', () => {
+        try { Motion.animate(el, { transform: ['scale(1.02)', 'scale(1)'] }, { duration: 0.2 }); } catch(e) {}
+      });
+    });
+  } catch(e) {}
+</script>
+
+</body>
+</html>
